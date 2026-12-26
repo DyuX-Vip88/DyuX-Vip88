@@ -1,81 +1,65 @@
- <p align="center">
-  <img src="https://raw.githubusercontent.com/DyuX-Vip88/DyuX-Vip88/main/input_a1752e_7.jpg" alt="DyuX Banner" width="100%" style="border-radius: 20px; box-shadow: 0 8px 24px rgba(255,182,193,0.3);" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Quicksand&weight=700&size=24&pause=1000&color=FF85A2&center=true&vCenter=true&width=500&height=50&lines=🌸+Welcome+to+DyuX's+Secret+Garden!+🌸;✨+Cute+Core+•+Kawaii+•+Anime+•+Gaming+✨;💖+Hello+Kitty+Lover+(*%3Eω%3C*)+💖;🎀+Always+gaming+%26+dreaming+💤" alt="Typing SVG" />
-</p>
+<!-- HEADER -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=36&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=720&lines=VipU88+-+NH%C3%80+C%C3%81I+UY+T%C3%8DN;T%C3%80I+L%E1%BB%98C+TI%E1%BB%80N+V%E1%BB%80;KIM+C%C6%AF%C6%A0NG+VIP" alt="Typing SVG" />
 
-<p align="center">
-  <a href="#-about-me">
-    <img src="https://img.shields.io/badge/🎀_kawaii-cutecore-FFB7C5?style=for-the-badge&logoColor=white" />
-  </a>
-  <a href="#-gaming">
-    <img src="https://img.shields.io/badge/🎮_gamer_girl-level_99-FFC0CB?style=for-the-badge&logoColor=white" />
-  </a>
-  <a href="#-hello-kitty">
-    <img src="https://img.shields.io/badge/🐱_hello_kitty-fan-FFD1DC?style=for-the-badge&logoColor=white" />
-  </a>
-</p>
+<br>
 
----
+💎💎💎
 
-<table align="center" width="100%" border="0" cellpadding="10" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌸 𝓦𝓮𝓵𝓬𝓸𝓶𝓮, 𝓢𝔀𝓮𝓮𝓽𝓲𝓮! 🌸</h3>
-      <p><i>"This user is very sensitive and cries frequently, please be gentle with them... 🎀✨"</i></p>
-      
-      <ul>
-        <li>🎀 <b>D O A N H / DYU :3 :</b> DyuX / DyuX-Vip88</li>
-        <li>🎂 <b>Vibe:</b> Cutecore, pastel pink, soft anime & fluffy dreams</li>
-        <li>🌸 <b>Thích nhất:</b> Hello Kitty, mèo con, kẹo ngọt 🍬 và đồ decor màu hồng</li>
-        <li>🎮 <b>Sở thích:</b> Cày game chill, nghe nhạc anime, trang trí , vẽ profile</li>
-        <li>💌 <i>"Mọi người ghé qua xin hãy để lại một nút follow ngọt ngào nhé! (*＾▽＾)b"</i></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <div style="background: #FFF0F5; border: 2px dashed #FFB6C1; border-radius: 16px; padding: 15px; width: 85%;">
-        <h4>🎀 𝓜𝔂 𝓕𝓪𝓿𝓸𝓻𝓲𝓽𝓮𝓼 🎀</h4>
-        <p>🍭 <b>Game:</b> Pony town ,  Minecraft, Roblox, Otome, Animal Crossing</p>
-        <p>🎵 <b>Music:</b> J-Pop, Lofi Cute, Kawaii Future Bass</p>
-        <p>🐱 <b>Characters:</b> Hello Kitty, My Melody, Kuromi, Cinnamoroll</p>
-        <p>💤 <b>Status:</b> <i>🌸 Chilling in my room......LAZY~🌸</i></p>
-      </div>
-    </td>
-  </tr>
-</table>
+<!-- GIF BỰA 1 -->
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="280"/>
+
+### 💎 **VipU88** 💎
+### 🔥 **NHÀ CÁI UY TÍN • CHẤT LƯỢNG • HÀNG CỰC NGON** 🔥
+
+**“Tài lộc vào nhà – Tiền về đầy túi”**  
+*Chơi lớn • Thắng lớn • Rút nhanh*
+
+<br>
+
+<!-- BADGES -->
+<img src="https://img.shields.io/badge/STATUS-ONLINE%2024%2F7-0D1117?style=for-the-badge&logo=statuspage&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/RANK-KIM%20C%C6%AF%C6%A0NG%20VIP-00F5FF?style=for-the-badge&logo=diamond&logoColor=white"/>
+<img src="https://img.shields.io/badge/UY%20T%C3%8DN-100%25-00FF9F?style=for-the-badge&logo=verified&logoColor=black"/>
+<img src="https://img.shields.io/badge/H%C3%80NG-C%E1%BB%B0C%20NGON-FFD700?style=for-the-badge&logo=star&logoColor=black"/>
+
+<br><br>
 
 ---
 
-<h3 align="center">🎀 𝓜𝔂 𝓢𝓽𝓪𝓽𝓼 & 𝓖𝓪𝓶𝓲𝓷𝓰 🎀</h3>
+### 💎 **BÀN TÀI XỈU KIM CƯƠNG** 💎
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DyuX-Vip88&show_icons=true&theme=rose&bg_color=FFF0F5&title_color=FF69B4&icon_color=FF1493&text_color=FF69B4&border_color=FFB6C1&border_radius=15" alt="DyuX GitHub Stats" height="150" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DyuX-Vip88&theme=rose&background=FFF0F5&title=FF69B4&ring=FFB6C1&fire=FF69B4&currStreakNum=FF1493&sideNums=FF69B4&sideLabels=FF69B4&dates=FF85A2&border=FFB6C1&border_radius=15" alt="DyuX Streak Stats" height="150" />
-</p>
+| 🎯 Cửa | 💰 Tỉ lệ | 🔥 Tình trạng |
+|-------|---------|--------------|
+| **TÀI**     | 1.95 | 🟢 Đang mở |
+| **XỈU**     | 1.95 | 🟢 Đang mở |
+| **BÃO**     | 12.0 | 💎 Siêu hiếm |
+| **SẤP**     | 8.5  | 🟡 Nóng |
 
----
+<br>
 
-<h3 align="center">🍨 𝓒𝓾𝓽𝓮 𝓣𝓸𝓸𝓵𝓫𝓸𝓧 🍨</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</p>
+<!-- GIF BỰA 2 -->
+<img src="https://media.giphy.com/media/3o7aD2s0X8v5eQzq3K/giphy.gif" width="300"/>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghvc/?username=DyuX-Vip88&color=ffb6c1&style=flat-square&label=🌸+Sweet+Visitors" alt="Visitors Count" />
-</p>
+### 💰 **BẢNG TÀI LỘC** 💰
 
-<p align="center">
-  <font color="#FFB6C1">🎀 𝒯𝒽𝒶𝓃𝓀 𝓎𝑜𝓊 𝒻𝑜𝓇 𝓋𝒾𝓈𝒾𝓉𝒾𝓃𝑔! 𝐻𝒶𝓋𝑒 𝒶 𝓁𝑜𝓋𝑒𝓁𝓎 𝒹𝒶𝓎~ ♡(っ◕‿◕)っ 🎀</font>
-</p>
-# dyuX-Kawaii
+| 🏆 Hạng | 👤 Thành viên | 💎 Cấp bậc | 📈 Tài lộc |
+|--------|---------------|-----------|-----------|
+| **#1** | **VipU88**    | Kim Cương | +888% |
+| **#2** | High Roller   | Vàng      | +420% |
+| **#3** | Đại Gia Code  | Bạch Kim  | +210% |
+| **#4** | Em đây        | Đang nạp  | 👀 |
+
+---
+
+### 🔥 **SỨC MẠNH NHÀ CÁI VipU88** 🔥
+
+```text
+[██████████] 100%  Uy tín tuyệt đối
+[██████████] 100%  Chất lượng hàng ngon
+[█████████░]  95%  Rút tiền siêu tốc
+[██████████] 100%  Tài lộc liên tục
+[██████████] 100%  Kim cương VIP
