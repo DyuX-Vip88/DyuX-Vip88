@@ -1,65 +1,62 @@
 <div align="center">
 
 <!-- HEADER -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=36&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=720&lines=VipU88+-+NH%C3%80+C%C3%81I+UY+T%C3%8DN;T%C3%80I+L%E1%BB%98C+TI%E1%BB%80N+V%E1%BB%80;KIM+C%C6%AF%C6%A0NG+VIP" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=38&duration=2500&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=NH%C3%80+C%C3%81I+THỊ+XÃ;T%C3%80I+X%E1%BB%86U+VIP;X%E1%BB%82+V%C3%80NG+-+N%E1%BB%94+H%E1%BB%A6" alt="Typing SVG" />
 
 <br>
 
-💎💎💎
+<img src="https://media.giphy.com/media/3o7aCTPPm4OHfRLSH6/giphy.gif" width="220"/>
 
-<!-- GIF BỰA 1 -->
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="280"/>
+### 🎰 **NHÀ CÁI THỊ XÃ** 🎰
+### 💎 **TÀI XỈU • SICBO • HIGH ROLLER** 💎
 
-### 💎 **VipU88** 💎
-### 🔥 **NHÀ CÁI UY TÍN • CHẤT LƯỢNG • HÀNG CỰC NGON** 🔥
-
-**“Tài lộc vào nhà – Tiền về đầy túi”**  
-*Chơi lớn • Thắng lớn • Rút nhanh*
+**“Xỉu về – Tài về – Tiền về túi”**  
+*Nhà cái uy tín số 1 khu vực ĐÔNG NAM Á*
 
 <br>
 
 <!-- BADGES -->
-<img src="https://img.shields.io/badge/STATUS-ONLINE%2024%2F7-0D1117?style=for-the-badge&logo=statuspage&logoColor=00F5FF"/>
-<img src="https://img.shields.io/badge/RANK-KIM%20C%C6%AF%C6%A0NG%20VIP-00F5FF?style=for-the-badge&logo=diamond&logoColor=white"/>
-<img src="https://img.shields.io/badge/UY%20T%C3%8DN-100%25-00FF9F?style=for-the-badge&logo=verified&logoColor=black"/>
-<img src="https://img.shields.io/badge/H%C3%80NG-C%E1%BB%B0C%20NGON-FFD700?style=for-the-badge&logo=star&logoColor=black"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%2024%2F7-black?style=for-the-badge&logo=clockify&logoColor=gold"/>
+<img src="https://img.shields.io/badge/RANK-NH%C3%80%20C%C3%81I%20VIP-gold?style=for-the-badge&logo=crown&logoColor=black"/>
+<img src="https://img.shields.io/badge/MODE-T%C3%80I%20X%E1%BB%86U%20LIVE-red?style=for-the-badge&logo=dice&logoColor=white"/>
+<img src="https://img.shields.io/badge/JACKPOT-ĐANG%20N%C3%93NG-orange?style=for-the-badge&logo=fire&logoColor=white"/>
 
 <br><br>
 
 ---
 
-### 💎 **BÀN TÀI XỈU KIM CƯƠNG** 💎
+### 🎲 **BÀN TÀI XỈU LIVE** 💎
 
-| 🎯 Cửa | 💰 Tỉ lệ | 🔥 Tình trạng |
-|-------|---------|--------------|
-| **TÀI**     | 1.95 | 🟢 Đang mở |
-| **XỈU**     | 1.95 | 🟢 Đang mở |
-| **BÃO**     | 12.0 | 💎 Siêu hiếm |
-| **SẤP**     | 8.5  | 🟡 Nóng |
+| 🎯 Kết quả | 💰 Tỉ lệ | 🔥 Status |
+|-----------|---------|----------|
+| **TÀI**   | 1.95    | 🟢 Đang hot |
+| **XỈU**   | 1.95    | 🟢 Đang hot |
+| **BÃO**   | 12.0    | 🔴 Siêu hiếm |
+| **SẤP**   | 8.5     | 🟡 Nóng máy |
 
 <br>
 
-<!-- GIF BỰA 2 -->
-<img src="https://media.giphy.com/media/3o7aD2s0X8v5eQzq3K/giphy.gif" width="300"/>
+<img src="https://media.giphy.com/media/l0MYC0LajbNkPQa8/giphy.gif" width="280"/>
 
 ---
 
-### 💰 **BẢNG TÀI LỘC** 💰
+### 💸 **BẢNG XẾP HẠNG CAO THỦ** 💸
 
-| 🏆 Hạng | 👤 Thành viên | 💎 Cấp bậc | 📈 Tài lộc |
-|--------|---------------|-----------|-----------|
-| **#1** | **VipU88**    | Kim Cương | +888% |
-| **#2** | High Roller   | Vàng      | +420% |
-| **#3** | Đại Gia Code  | Bạch Kim  | +210% |
-| **#4** | Em đây        | Đang nạp  | 👀 |
+| 🏆 Hạng | 👤 Người chơi | 💰 Vốn | 📈 Lãi |
+|--------|---------------|--------|-------|
+| **#1** | **tiền nhà**   | 999tr  | +420% |
+| **#2** | High Roller   | 500tr  | +180% |
+| **#3** | Code God      | 300tr  | +95%  |
+| **#4** | Em đây nè     | Đang nạp | 👀 |
 
 ---
 
-### 🔥 **SỨC MẠNH NHÀ CÁI VipU88** 🔥
+### 💎🔥 **KỸ NĂNG NHÀ CÁI** 🔥💎
 
 ```text
-[██████████] 100%  Uy tín tuyệt đối
-[██████████] 100%  Chất lượng hàng ngon
-[█████████░]  95%  Rút tiền siêu tốc
-[██████████] 100%  Tài lộc liên tục
-[██████████] 100%  Kim cương VIP
+[██████████] 100%  Tài Xỉu Prediction
+[█████████░]  95%  Quản lý vốn
+[██████████] 100%  Tâm lý chiến
+[████████░░]  85%  Code & Deploy
+[██████████] 100%  Đểu có tâm
+📞: +84 3667 1836
