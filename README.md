@@ -25,11 +25,11 @@
 
 ---
 
-### 🎲 **BÀN TÀU XỈU LIVE** 🎲
+### 🎲 **BÀN TÀI XỈU LIVE** 🎲
 
 | 🎯 Kết quả | 💰 Tỉ lệ | 🔥 Status |
 |-----------|---------|----------|
-| **TÀU**   | 1.95    | 🟢 Đang hot |
+| **TÀI**   | 1.95    | 🟢 Đang hot |
 | **XỈU**   | 1.95    | 🟢 Đang hot |
 | **BÃO**   | 12.0    | 🔴 Siêu hiếm |
 | **SẤP**   | 8.5     | 🟡 Nóng máy |
@@ -54,7 +54,7 @@
 ### 🔥 **KỸ NĂNG NHÀ CÁI** 🔥
 
 ```text
-[██████████] 100%  Tàu Xỉu Prediction
+[██████████] 100%  TàI Xỉu Prediction
 [█████████░]  95%  Quản lý vốn
 [██████████] 100%  Tâm lý chiến
 [████████░░]  85%  Code & Deploy
