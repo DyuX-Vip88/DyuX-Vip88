@@ -8,7 +8,7 @@
 <img src="https://media.giphy.com/media/3o7aCTPPm4OHfRLSH6/giphy.gif" width="220"/>
 
 ### 🎰 **NHÀ CÁI THỊ XÃ** 🎰
-### 🔥 **TÀU XỈU • SICBO • HIGH ROLLER** 🔥
+### 🔥 **TÀIXỈU • SICBO • HIGH ROLLER** 🔥
 
 **“Xỉu về – Tài về – Tiền về túi”**  
 *Nhà cái uy tín số 1 khu vực ĐÔNG NAM Á*
